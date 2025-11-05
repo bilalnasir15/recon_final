@@ -1,0 +1,14 @@
+[
+  {
+    "port": 80,
+    "open": true,
+    "banner": "HTTP 200",
+    "scanned_at": "2025-11-05T19:18:40.845811+00:00"
+  },
+  {
+    "port": 443,
+    "open": true,
+    "banner": "HTTPS 200",
+    "scanned_at": "2025-11-05T19:18:40.846518+00:00"
+  }
+]

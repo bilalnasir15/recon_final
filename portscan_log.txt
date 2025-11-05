@@ -1,0 +1,3 @@
+2025-11-05 14:18:40,845 [INFO] Scanning host=facebook.com resolved_ip=157.240.227.35 ports=[80, 443]
+2025-11-05 14:18:41,985 [INFO] port 443 -> open=True
+2025-11-05 14:18:42,023 [INFO] port 80 -> open=True

@@ -1,0 +1,65 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [ -z "${1:-}" ]; then echo "Usage: $0 <target> [ports...]"; exit 1; fi
+TARGET="$1"; shift || true
+PORTS=("$@")
+# activate venv if present
+if [ -f ".venv/bin/activate" ]; then
+  # shellcheck disable=SC1091
+  source .venv/bin/activate
+fi
+CMD=(python3 runner.py "$TARGET")
+if [ "${#PORTS[@]}" -gt 0 ]; then CMD+=(--ports "${PORTS[@]}"); fi
+echo "Running: ${CMD[*]}"
+"${CMD[@]}"
+COL="collected_${TARGET}.json"
+if [ ! -f "$COL" ]; then
+  echo "Error: expected output $COL not found"
+  exit 2
+fi
+python3 - <<PY
+import json
+from tabulate import tabulate
+d=json.load(open("$COL"))
+print("== SUMMARY ==")
+print("Target:", d.get("webinfo",{}).get("target",""))
+print("Scan started:", d.get("scan_started"))
+print("Scan finished:", d.get("scan_finished"))
+print("Duration:", d.get("scan_duration"))
+print()
+print("== WHOIS ==")
+print(json.dumps(d.get("whois"), indent=2)[:2000])
+print()
+print("== DNS ==")
+print(json.dumps(d.get("dns"), indent=2))
+print()
+print("== SUBDOMAINS (first 200) ==")
+subs = d.get("subdomains",[])
+if isinstance(subs, list):
+    for i,s in enumerate(subs[:200],1):
+        print(f"{i:3}. {s}")
+else:
+    print(subs)
+print()
+print("== WEBINFO ==")
+rows=[]
+for e in d.get("webinfo",{}).get("entries",[]):
+    rows.append([e.get("url"), e.get("status"), (e.get("title") or "")[:60], e.get("server"), e.get("content_type"), f"{e.get('elapsed_ms','?')} ms"])
+if rows:
+    print(tabulate(rows, headers=["URL","Status","Title","Server","Type","Latency"], tablefmt='grid'))
+else:
+    print("No webinfo entries")
+print()
+print("== PORTS ==")
+prow=[]
+for p in d.get("ports",[]):
+    prow.append([p.get("port"), 'open' if p.get("open") else 'closed', (p.get("banner") or '')[:140], p.get("scanned_at")])
+if prow:
+    print(tabulate(prow, headers=["Port","State","Banner (snip)","Scanned At"], tablefmt='grid'))
+else:
+    print("No ports data")
+print()
+print("Text report:", f"report_{TARGET}.txt")
+print("HTML report:", f"report_{TARGET}.html")
+PY
+echo "Done. Reports: report_${TARGET}.txt and report_${TARGET}.html"

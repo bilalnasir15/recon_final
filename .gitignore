@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Outputs (reports & collected data)
+collected_*.json
+report_*.txt
+report_*.html
+last_full_run.txt
+*.log
+
+# OS
+.DS_Store

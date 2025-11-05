@@ -1,0 +1,24 @@
+/home/kali/recon_final/runner.py:38: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  start = datetime.datetime.utcnow().isoformat()+'Z'
+INFO:root:Scan start for facebook.com
+Scan start for facebook.com
+INFO: Scan start for facebook.com
+INFO:root:Scanning host=157.240.227.35 resolved_ip=157.240.227.35 ports=[80, 443]
+Scanning host=157.240.227.35 resolved_ip=157.240.227.35 ports=[80, 443]
+INFO: Scanning host=157.240.227.35 resolved_ip=157.240.227.35 ports=[80, 443]
+INFO:portscan:port 443 -> open=True
+port 443 -> open=True
+INFO: port 443 -> open=True
+INFO:portscan:port 80 -> open=True
+port 80 -> open=True
+INFO: port 80 -> open=True
+/home/kali/recon_final/runner.py:76: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  data['scan_finished'] = datetime.datetime.utcnow().isoformat()+'Z'
+INFO:root:Scan finished for facebook.com
+Scan finished for facebook.com
+INFO: Scan finished for facebook.com
+INFO:root:Saved data to collected_facebook.com.json
+Saved data to collected_facebook.com.json
+INFO: Saved data to collected_facebook.com.json
+Saved data to collected_facebook.com.json
+Reports generated.

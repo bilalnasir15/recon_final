@@ -1,0 +1,493 @@
+Running: python3 runner.py facebook.com --ports 80 443
+/home/kali/recon_final/runner.py:38: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  start = datetime.datetime.utcnow().isoformat()+'Z'
+INFO:root:Scan start for facebook.com
+Scan start for facebook.com
+INFO: Scan start for facebook.com
+INFO:root:Scanning host=157.240.227.35 resolved_ip=157.240.227.35 ports=[80, 443]
+Scanning host=157.240.227.35 resolved_ip=157.240.227.35 ports=[80, 443]
+INFO: Scanning host=157.240.227.35 resolved_ip=157.240.227.35 ports=[80, 443]
+INFO:portscan:port 443 -> open=True
+port 443 -> open=True
+INFO: port 443 -> open=True
+INFO:portscan:port 80 -> open=True
+port 80 -> open=True
+INFO: port 80 -> open=True
+/home/kali/recon_final/runner.py:76: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  data['scan_finished'] = datetime.datetime.utcnow().isoformat()+'Z'
+INFO:root:Scan finished for facebook.com
+Scan finished for facebook.com
+INFO: Scan finished for facebook.com
+INFO:root:Saved data to collected_facebook.com.json
+Saved data to collected_facebook.com.json
+INFO: Saved data to collected_facebook.com.json
+Saved data to collected_facebook.com.json
+Reports generated.
+== SUMMARY ==
+"2025-11-05T20:53:00.660122Z"
+"2025-11-05T20:53:19.346619Z"
+"0:00:18.686497"
+
+== WHOIS (partial) ==
+{
+  "domain_name": "FACEBOOK.COM",
+  "registrar": "RegistrarSafe, LLC",
+  "registrar_url": "['http://www.registrarsafe.com', 'https://www.registrarsafe.com']",
+  "reseller": "",
+  "whois_server": "whois.registrarsafe.com",
+  "referral_url": "",
+  "updated_date": "2025-04-23 19:08:37+00:00",
+  "creation_date": "1997-03-29 05:00:00+00:00",
+  "expiration_date": "2034-03-30 04:00:00+00:00",
+  "name_servers": "['A.NS.FACEBOOK.COM', 'B.NS.FACEBOOK.COM', 'C.NS.FACEBOOK.COM', 'D.NS.FACEBOOK.COM']",
+  "status": "['clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited', 'clientTransferProhibited https://icann.org/epp#clientTransferProhibited', 'clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited', 'serverDeleteProhibited https://icann.org/epp#serverDeleteProhibited', 'serverTransferProhibited https://icann.org/epp#serverTransferProhibited', 'serverUpdateProhibited https://icann.org/epp#serverUpdateProhibited', 'clientDeleteProhibited https://www.icann.org/epp#clientDeleteProhibited', 'clientTransferProhibited https://www.icann.org/epp#clientTransferProhibited', 'clientUpdateProhibited https://www.icann.org/epp#clientUpdateProhibited', 'serverDeleteProhibited https://www.icann.org/epp#serverDeleteProhibited', 'serverTransferProhibited https://www.icann.org/epp#serverTransferProhibited', 'serverUpdateProhibited https://www.icann.org/epp#serverUpdateProhibited']",
+  "emails": "['abusecomplaints@registrarsafe.com', 'domain@fb.com']",
+  "dnssec": "unsigned",
+  "name": "Domain Admin",
+  "org": "Meta Platforms, Inc.",
+  "address": "1601 Willow Rd",
+  "city": "Menlo Park",
+  "state": "CA",
+  "registrant_postal_code": "94025",
+  "country": "US",
+  "tech_name": "Domain Admin",
+  "tech_org": "Meta Platforms, Inc.",
+  "admin_name": "Domain Admin",
+  "admin_org": "Meta Platforms, Inc."
+}
+
+== DNS ==
+{
+  "A": [
+    "157.240.227.35"
+  ],
+  "AAAA": [
+    "2a03:2880:f167:81:face:b00c:0:25de"
+  ],
+  "MX": [
+    "10 smtpin.vvv.facebook.com."
+  ],
+  "NS": [
+    "a.ns.facebook.com.",
+    "b.ns.facebook.com.",
+    "c.ns.facebook.com.",
+    "d.ns.facebook.com."
+  ],
+  "TXT": [
+    "\"google-site-verification=A2WZWCNQHrGV_TWwKh6KHY90tY0SHZo_RnyMJoDaG0s\"",
+    "\"google-site-verification=sK6uY9x7eaMoEMfn3OILqwTFYgaNp4llmguKI-C3_iA\"",
+    "\"google-site-verification=wdH5DTJTc9AYNwVunSVFeK0hYDGUIEOGb-RReU6pJlY\"",
+    "\"v=spf1 redirect=_spf.facebook.com\"",
+    "\"zoom-domain-verification=4b2ef4e1-6dee-4483-9869-9bef353fd147\""
+  ],
+  "resolved_ips": [
+    "157.240.227.35"
+  ]
+}
+
+== SUBDOMAINS (first 200) ==
+a.ok.facebook.com
+account-control.facebook.com----retrieve-info.albayrakyangin.com
+adtools.facebook.com
+ak.facebook.com
+alpha.facebook.com
+api.connect.facebook.com
+api.facebook.com
+ash-cas01.thefacebook.com
+ash-cas02.thefacebook.com
+ash-cas03.thefacebook.com
+ash-cas04.thefacebook.com
+ash-cas05.thefacebook.com
+ash-cas06.thefacebook.com
+ash-hub01.thefacebook.com
+ash-hub02.thefacebook.com
+ash-hub03.thefacebook.com
+ash-hub04.thefacebook.com
+ash-hub05.thefacebook.com
+ash-hub06.thefacebook.com
+assistant.facebook.com
+autodiscover.facebook.com
+autodiscover.thefacebook.com
+beta.facebook.com
+bigzipfiles.facebook.com
+channel.facebook.com
+chat.facebook.com
+china--facebook.com
+cinyour.facebook.com
+cinyourrc.facebook.com
+circa.vip.facebook.com
+circa.vvv.facebook.com
+cisco-imc.iad3.facebook.com
+clientsidetesticici.facebook.com
+connect.facebook.com
+cpanel.the--facebook.com
+cstools.facebook.com
+ctscan.facebook.com
+dev.facebook.com
+devvm1958.ftw3.facebook.com
+dewey-lfs.vip.facebook.com
+dewey.vip.facebook.com
+dns.facebook.com
+drmail.thefacebook.com
+extern.facebook.com
+extools.facebook.com
+f--facebook.com
+facebook-amex-dev.facebook.com
+facebook-amex-encryption.facebook.com
+facebook-amex-sign-enc-dev.facebook.com
+facebook-amex-sign.facebook.com
+facebook-amex.facebook.com
+facebook-icd-autopay.facebook.com
+facebook.com
+facebook.com--12345.us
+facebook.com--17234876.f1243.org.ng
+facebook.com--1723487635u93.doublers.org
+facebook.com--172348767649697930697304.f1243.net
+facebook.com--alert.pw
+fb.alpha.facebook.com
+fb.beta.facebook.com
+fb.m.alpha.facebook.com
+fb.m.beta.facebook.com
+gsstore.the--facebook.com
+hr.facebook.com
+hyper-boundary-gate.vip.facebook.com
+hyper-boundary-gate.vvv.facebook.com
+intermcr.facebook.com
+intern.facebook.com
+interngraph.prod.scgraph.facebook.com
+interngraph.scgraph.facebook.com
+interngraph.staging.scgraph.facebook.com
+interninyour.facebook.com
+internmc.facebook.com
+internmcr.facebook.com
+inyour.facebook.com
+inyourrc.facebook.com
+jenkins.presto.data.facebook.com
+lantern.facebook.com
+latest.facebook.com
+legacymail.thefacebook.com
+letools.facebook.com
+lisp4.facebook.com
+lite.facebook.com
+llama-ztp.corp.facebook.com
+login.beta.facebook.com
+login.connect.facebook.com
+login.facebook.com
+m.alpha.facebook.com
+m.beta.facebook.com
+m.facebook.com
+m.facebook.com--------------------------------------------------any.vietnamyo.com
+m.facebook.com----------------validate----step1.cardsforu.com
+m.facebook.com------------step1-----acc---verify.digi-worx.com
+m.facebook.com-----------n.slickgt.com.br
+m.facebook.com----------step1---confirm.sorgu2.com
+m.facebook.com---------terms-of-service.digi-worx.com
+m.facebook.com-------reconnect--account.jsfunerals.co.uk
+m.facebook.com------details---terms.wulkan.co.tz
+m.facebook.com------login---step1.akuevi.net
+m.facebook.com-----disable----checkdata.atashkarco.ir
+m.facebook.com-----validate---read---new---tos.yudumay.com
+m.facebook.com----securelogin--confirm.wpthm.ir
+m.facebook.com---172187196801147-hcrefart6frqv.skamms.com
+m.facebook.com--photo-id-12567747644457.duhocnhe.com
+m.facebook.com--viewtrade-1218162.sayursayur.com
+m.intern.facebook.com
+m.internmc.facebook.com
+m.prod.facebook.com
+mail.facebook.com
+mail.the--facebook.com
+mail.thefacebook.com
+mailapac.facebook.com
+maileast.facebook.com
+mailemea.facebook.com
+msgin-regional.vvv.facebook.com
+msgin.t.facebook.com
+msgin.vvv.facebook.com
+netdna01.iad3.facebook.com
+netdna01.sjc1.facebook.com
+newdev.facebook.com
+news--facebook.com
+outlook.facebook.com
+p.facebook.com
+perfshield.facebook.com
+playpen0.facebook.com
+playpen1.facebook.com
+playpen10.facebook.com
+playpen11.facebook.com
+playpen12.facebook.com
+playpen13.facebook.com
+playpen14.facebook.com
+playpen15.facebook.com
+playpen16.facebook.com
+playpen17.facebook.com
+playpen18.facebook.com
+playpen19.facebook.com
+playpen2.facebook.com
+playpen20.facebook.com
+playpen21.facebook.com
+playpen22.facebook.com
+playpen23.facebook.com
+playpen24.facebook.com
+playpen25.facebook.com
+playpen26.facebook.com
+playpen27.facebook.com
+playpen28.facebook.com
+playpen29.facebook.com
+playpen3.facebook.com
+playpen30.facebook.com
+playpen4.facebook.com
+playpen5.facebook.com
+playpen6.facebook.com
+playpen7.facebook.com
+playpen8.facebook.com
+playpen9.facebook.com
+presto.vip.facebook.com
+prod.facebook.com
+prod.scgraph.facebook.com
+proxygen-verifier.facebook.com
+proxygen_verifier.facebook.com
+pubinyour.facebook.com
+push.delivery.facebook.com
+rampart.facebook.com
+rampart001.facebook.com
+rampart001.rampart.facebook.com
+rampart002.facebook.com
+rampart002.rampart.facebook.com
+rampart003.facebook.com
+rampart003.rampart.facebook.com
+rampart004.facebook.com
+rampart004.rampart.facebook.com
+rampart005.facebook.com
+rampart005.rampart.facebook.com
+rampart006.facebook.com
+rampart006.rampart.facebook.com
+rampart007.facebook.com
+rampart007.rampart.facebook.com
+rampart008.facebook.com
+rampart008.rampart.facebook.com
+rampart009.facebook.com
+rampart009.rampart.facebook.com
+rampart010.facebook.com
+rampart010.rampart.facebook.com
+rampart011.facebook.com
+rampart011.rampart.facebook.com
+rampart012.facebook.com
+rampart012.rampart.facebook.com
+rampart013.facebook.com
+rampart013.rampart.facebook.com
+rampart014.facebook.com
+rampart014.rampart.facebook.com
+rampart015.facebook.com
+rampart015.rampart.facebook.com
+rampart016.facebook.com
+rampart016.rampart.facebook.com
+rampart017.facebook.com
+rampart017.rampart.facebook.com
+rampart018.facebook.com
+rampart018.rampart.facebook.com
+rampart019.facebook.com
+
+== WEBINFO ==
+{
+  "target": "facebook.com",
+  "timestamp": "2025-11-05T20:53:15.007207Z",
+  "entries": [
+    {
+      "url": "https://facebook.com",
+      "timestamp": "2025-11-05T20:53:15.007223Z",
+      "status": 200,
+      "title": "‫Facebook - لاگ ان کریں یا سائن اپ کریں‬",
+      "headers": {
+        "Vary": "Accept-Encoding",
+        "Content-Encoding": "gzip",
+        "Set-Cookie": "fr=0tAgRRK8Yf3ZXhqOW..BpC7k7..AAA.0.0.BpC7k7.AWffBWtFIE94TpIhfQnjlRl6xXY; expires=Tue, 03-Feb-2026 20:53:15 GMT; Max-Age=7776000; path=/; domain=.facebook.com; secure; httponly, sb=O7kLaWzqG26589BNmQxxhBkl; expires=Thu, 10-Dec-2026 20:53:15 GMT; Max-Age=34560000; path=/; domain=.facebook.com; secure; httponly",
+        "reporting-endpoints": "coop_report=\"https://www.facebook.com/browser_reporting/coop/?minimize=0\", default=\"https://www.facebook.com/ajax/browser_error_reports/?device_level=unknown&brsid=7569347261828773698&cpp=C3&cv=1029440622&st=1762375995677\", permissions_policy=\"https://www.facebook.com/ajax/browser_error_reports/\"",
+        "report-to": "{\"max_age\":2592000,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/browser_reporting\\/coop\\/?minimize=0\"}],\"group\":\"coop_report\",\"include_subdomains\":true}, {\"max_age\":259200,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/?device_level=unknown&brsid=7569347261828773698&cpp=C3&cv=1029440622&st=1762375995677\"}]}, {\"max_age\":21600,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/\"}],\"group\":\"permissions_policy\"}",
+        "content-security-policy": "default-src blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-UiyGFPYU' blob: 'self' connect.facebook.net 'unsafe-eval' https://*.google-analytics.com *.google.com;style-src *.fbcdn.net data: *.facebook.com 'unsafe-inline' https://fonts.googleapis.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* wss://*.whatsapp.com:* wss://*.fbcdn.net attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' http://localhost:3103 wss://gateway.facebook.com wss://edge-chat.facebook.com wss://snaptu-d.facebook.com wss://kaios-d.facebook.com/ v.whatsapp.net *.fbsbx.com *.fb.com https://*.google-analytics.com;font-src data: *.facebook.com *.fbcdn.net *.fbsbx.com https://fonts.gstatic.com;img-src *.fbcdn.net *.facebook.com data: https://*.fbsbx.com facebook.com *.cdninstagram.com fbsbx.com fbcdn.net connect.facebook.net *.carriersignal.info blob: android-webview-video-poster: *.whatsapp.net *.fb.com *.oculuscdn.com *.tenor.co *.tenor.com *.giphy.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google-analytics.com;media-src *.cdninstagram.com blob: *.fbcdn.net *.fbsbx.com www.facebook.com *.facebook.com data: *.tenor.co *.tenor.com https://*.giphy.com;child-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;frame-src *.facebook.com *.fbsbx.com fbsbx.com data: www.instagram.com *.fbcdn.net accounts.meta.com *.accounts.meta.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://td.doubleclick.net *.google.com *.doubleclick.net;manifest-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;object-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;worker-src blob: *.facebook.com data:;block-all-mixed-content;upgrade-insecure-requests;",
+        "X-Frame-Options": "DENY",
+        "document-policy": "force-load-at-top, include-js-call-stacks-in-crash-reports",
+        "permissions-policy": "accelerometer=(), attribution-reporting=(self), autoplay=(), bluetooth=(), browsing-topics=(self), camera=(self), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(self), clipboard-write=(self), compute-pressure=(), display-capture=(self), encrypted-media=(self), fullscreen=(self), gamepad=*, geolocation=(self), gyroscope=(), hid=(), idle-detection=(), interest-cohort=(self), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(self), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), private-state-token-issuance=(), publickey-credentials-get=(self), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=(self);report-to=\"permissions_policy\"",
+        "cross-origin-resource-policy": "same-origin",
+        "cross-origin-opener-policy": "unsafe-none",
+        "Pragma": "no-cache",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate",
+        "Expires": "Sat, 01 Jan 2000 00:00:00 GMT",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "0",
+        "origin-agent-cluster": "?1",
+        "Strict-Transport-Security": "max-age=15552000; preload",
+        "Content-Type": "text/html; charset=\"utf-8\"",
+        "X-FB-Debug": "dxmSSx0TKYrJiOp/c/gYscfsd4AnAPA8QL66CsDe5lVdyUlSyd3NY8XN7nYJjIX9I+h3I7+qQYUGQDinhCfXSQ==",
+        "Date": "Wed, 05 Nov 2025 20:53:15 GMT",
+        "X-FB-Connection-Quality": "EXCELLENT; q=0.9, rtt=47, rtx=0, c=10, mss=1392, tbw=3686, tp=-1, tpl=-1, uplat=263, ullat=0",
+        "Alt-Svc": "h3=\":443\"; ma=86400",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive"
+      },
+      "server": "",
+      "x_powered_by": "",
+      "content_type": "text/html; charset=\"utf-8\"",
+      "elapsed_ms": 558,
+      "tech_hints": [],
+      "tls": {
+        "subject": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "stateOrProvinceName",
+              "California"
+            ]
+          ],
+          [
+            [
+              "localityName",
+              "Menlo Park"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Meta Platforms, Inc."
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "*.facebook.com"
+            ]
+          ]
+        ],
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "DigiCert Inc"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+            ]
+          ]
+        ],
+        "notBefore": "Aug 15 00:00:00 2025 GMT",
+        "notAfter": "Nov 13 23:59:59 2025 GMT",
+        "subjectAltName": [
+          [
+            "DNS",
+            "*.facebook.com"
+          ],
+          [
+            "DNS",
+            "*.facebook.net"
+          ],
+          [
+            "DNS",
+            "*.fbcdn.net"
+          ],
+          [
+            "DNS",
+            "*.fbsbx.com"
+          ],
+          [
+            "DNS",
+            "*.m.facebook.com"
+          ],
+          [
+            "DNS",
+            "*.messenger.com"
+          ],
+          [
+            "DNS",
+            "*.xx.fbcdn.net"
+          ],
+          [
+            "DNS",
+            "*.xy.fbcdn.net"
+          ],
+          [
+            "DNS",
+            "*.xz.fbcdn.net"
+          ],
+          [
+            "DNS",
+            "facebook.com"
+          ],
+          [
+            "DNS",
+            "messenger.com"
+          ]
+        ]
+      }
+    },
+    {
+      "url": "http://facebook.com",
+      "timestamp": "2025-11-05T20:53:16.246035Z",
+      "status": 200,
+      "title": "‫Facebook - لاگ ان کریں یا سائن اپ کریں‬",
+      "headers": {
+        "Vary": "Accept-Encoding",
+        "Content-Encoding": "gzip",
+        "Set-Cookie": "fr=0jJkixqGFdIQ4ex47..BpC7k8..AAA.0.0.BpC7k8.AWeV9skffrqljTHQ7uCc6v6iZTQ; expires=Tue, 03-Feb-2026 20:53:16 GMT; Max-Age=7776000; path=/; domain=.facebook.com; secure; httponly, sb=PLkLaSZj0RSWuVq7NkpbkzQ8; expires=Thu, 10-Dec-2026 20:53:16 GMT; Max-Age=34560000; path=/; domain=.facebook.com; secure; httponly",
+        "reporting-endpoints": "coop_report=\"https://www.facebook.com/browser_reporting/coop/?minimize=0\", default=\"https://www.facebook.com/ajax/browser_error_reports/?device_level=unknown&brsid=7569347266093790847&cpp=C3&cv=1029440622&st=1762375996984\", permissions_policy=\"https://www.facebook.com/ajax/browser_error_reports/\"",
+        "report-to": "{\"max_age\":2592000,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/browser_reporting\\/coop\\/?minimize=0\"}],\"group\":\"coop_report\",\"include_subdomains\":true}, {\"max_age\":259200,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/?device_level=unknown&brsid=7569347266093790847&cpp=C3&cv=1029440622&st=1762375996984\"}]}, {\"max_age\":21600,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/\"}],\"group\":\"permissions_policy\"}",
+        "content-security-policy": "default-src blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-1jYoa9cm' blob: 'self' connect.facebook.net 'unsafe-eval' https://*.google-analytics.com *.google.com;style-src *.fbcdn.net data: *.facebook.com 'unsafe-inline' https://fonts.googleapis.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* wss://*.whatsapp.com:* wss://*.fbcdn.net attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' http://localhost:3103 wss://gateway.facebook.com wss://edge-chat.facebook.com wss://snaptu-d.facebook.com wss://kaios-d.facebook.com/ v.whatsapp.net *.fbsbx.com *.fb.com https://*.google-analytics.com;font-src data: *.facebook.com *.fbcdn.net *.fbsbx.com https://fonts.gstatic.com;img-src *.fbcdn.net *.facebook.com data: https://*.fbsbx.com facebook.com *.cdninstagram.com fbsbx.com fbcdn.net connect.facebook.net *.carriersignal.info blob: android-webview-video-poster: *.whatsapp.net *.fb.com *.oculuscdn.com *.tenor.co *.tenor.com *.giphy.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google-analytics.com;media-src *.cdninstagram.com blob: *.fbcdn.net *.fbsbx.com www.facebook.com *.facebook.com data: *.tenor.co *.tenor.com https://*.giphy.com;child-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;frame-src *.facebook.com *.fbsbx.com fbsbx.com data: www.instagram.com *.fbcdn.net accounts.meta.com *.accounts.meta.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://td.doubleclick.net *.google.com *.doubleclick.net;manifest-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;object-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;worker-src blob: *.facebook.com data:;block-all-mixed-content;upgrade-insecure-requests;",
+        "X-Frame-Options": "DENY",
+        "document-policy": "force-load-at-top, include-js-call-stacks-in-crash-reports",
+        "permissions-policy": "accelerometer=(), attribution-reporting=(self), autoplay=(), bluetooth=(), browsing-topics=(self), camera=(self), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(self), clipboard-write=(self), compute-pressure=(), display-capture=(self), encrypted-media=(self), fullscreen=(self), gamepad=*, geolocation=(self), gyroscope=(), hid=(), idle-detection=(), interest-cohort=(self), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(self), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), private-state-token-issuance=(), publickey-credentials-get=(self), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=(self);report-to=\"permissions_policy\"",
+        "cross-origin-resource-policy": "same-origin",
+        "cross-origin-opener-policy": "unsafe-none",
+        "Pragma": "no-cache",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate",
+        "Expires": "Sat, 01 Jan 2000 00:00:00 GMT",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "0",
+        "origin-agent-cluster": "?1",
+        "Strict-Transport-Security": "max-age=15552000; preload",
+        "Content-Type": "text/html; charset=\"utf-8\"",
+        "X-FB-Debug": "ionOqnjZNcP9Akc6/WN44xxm1poYq4ODVXdDUYd3UjjYGZGMAXq0i8h96Q4O+BNTA4v+vxIZ9lo39LhetvHgpA==",
+        "Date": "Wed, 05 Nov 2025 20:53:17 GMT",
+        "X-FB-Connection-Quality": "EXCELLENT; q=0.9, rtt=49, rtx=0, c=10, mss=1392, tbw=3687, tp=-1, tpl=-1, uplat=262, ullat=0",
+        "Alt-Svc": "h3=\":443\"; ma=86400",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive"
+      },
+      "server": "",
+      "x_powered_by": "",
+      "content_type": "text/html; charset=\"utf-8\"",
+      "elapsed_ms": 527,
+      "tech_hints": []
+    }
+  ]
+}
+
+== PORTS ==
+[
+  {
+    "port": 80,
+    "open": true,
+    "banner": "HTTP 500",
+    "scanned_at": "2025-11-05T20:53:18.681890+00:00"
+  },
+  {
+    "port": 443,
+    "open": true,
+    "banner": "HTTPS 500",
+    "scanned_at": "2025-11-05T20:53:18.682679+00:00"
+  }
+]
+
+Text report: report_facebook.com.txt
+HTML report: report_facebook.com.html
